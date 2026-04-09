@@ -1,0 +1,12 @@
+que es un ciclo while
+permite repetir un bloque de instrucciones mientras una condicion sea verdadera. es muy util cuando no queremos escribir varias veces
+la misma instruccion y cuando necesitamos repetir algo hasta que ocurra cierta condicion
+necesitamos
+una variable de control
+una condicion que se evalua
+una forma simple de imaginarlo es asi
+inicio - inicializar una variable - preguntar si la condicion es verdadera - si es verdadera ejecutar el bloque - actualizar la variable
+volver a evaluar la condicion - si es falsa, salir del ciclo
+ejemplo
+
+12 + 9
